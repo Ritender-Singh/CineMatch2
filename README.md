@@ -15,6 +15,7 @@ A sleek, AI-powered movie recommendation engine built with **Python**, **Machine
 - **API**: OMDb API (for real-time movie posters)
 - **Language**: Python
 
+##
 ## 📂 Project Structure
 ```text
 CineMatch-AI/
